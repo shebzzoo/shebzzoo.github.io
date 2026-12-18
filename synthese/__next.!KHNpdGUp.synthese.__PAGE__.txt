@@ -1,0 +1,26 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:I[97367,["$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$4"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$4"],"$11"]
+13:I[27201,["$4"],"IconMark"]
+:HL["/_next/static/chunks/3889fn4qk1elc.css","style"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section",null,{"className":"sur-violet vdaWDW_bandeau","children":["$","div",null,{"className":"conteneur vdaWDW_grille","children":[null,["$","h1",null,{"className":"vdaWDW_titre","children":["Tableau de synthèse"]}],["$","p",null,{"className":"lead vdaWDW_chapo","children":["Le tableau de synthèse des réalisations professionnelles, tel que remis au jury."]}],["$","div",null,{"className":"vdaWDW_suite","children":[["$","a",null,{"className":"bouton","href":"/tableau-de-synthese.pdf","target":"_blank","rel":"noopener noreferrer","children":["Ouvrir en plein écran",["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 20 20","fill":"none","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"square","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M6 14l8-8M7 5h8v8"}]}]]}],["$","a",null,{"className":"bouton bouton--contour","href":"/tableau-de-synthese.pdf","download":true,"children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 20 20","fill":"none","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"square","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M10 3v10M5 9l5 5 5-5M4 17h12"}]}],"Télécharger le PDF"]}]]}]]}]}],["$","section",null,{"className":"qe6cha_section","aria-label":"Document","children":["$","div",null,{"className":"conteneur","children":["$","object",null,{"className":"qe6cha_pdf","data":"/tableau-de-synthese.pdf#toolbar=1&navpanes=0&view=FitH","type":"application/pdf","aria-label":"Tableau de synthèse des réalisations professionnelles (PDF)","children":["$","p",null,{"children":["Ce navigateur n'affiche pas le PDF ici."," ",["$","a",null,{"className":"lien","href":"/tableau-de-synthese.pdf","target":"_blank","rel":"noopener noreferrer","children":"L'ouvrir dans un onglet"}],"."]}]}]}]}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3889fn4qk1elc.css","precedence":"next"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$9"}}]]
+2:[["children",{"s":"synthese","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#4535c1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tableau de synthèse · Ethan Pham"}],["$","meta","1",{"name":"description","content":"Le tableau de synthèse des réalisations professionnelles d'Ethan Pham, BTS SIO SISR, tel que remis au jury."}],["$","meta","2",{"name":"application-name","content":"Portfolio Ethan Pham"}],["$","meta","3",{"name":"author","content":"Ethan Pham"}],["$","meta","4",{"property":"og:title","content":"Tableau de synthèse · Ethan Pham"}],["$","meta","5",{"property":"og:description","content":"Le tableau de synthèse des réalisations professionnelles d'Ethan Pham, BTS SIO SISR, tel que remis au jury."}],["$","meta","6",{"property":"og:site_name","content":"Ethan Pham"}],["$","meta","7",{"property":"og:locale","content":"fr_FR"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Tableau de synthèse · Ethan Pham"}],["$","meta","11",{"name":"twitter:description","content":"Le tableau de synthèse des réalisations professionnelles d'Ethan Pham, BTS SIO SISR, tel que remis au jury."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.3rdrffb3c2goy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L13","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$9"}},"u":"$@15","b":"J9mhced_cBqdHHibqTwp_"}
+d:null
+15:true
+9:300
+9:C
+7:"$undefined"
+14:"$undefined"
+e:"$undefined"
